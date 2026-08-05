@@ -1,4 +1,5 @@
 #golden apples are a work in progress
+#this is an edit to my file
 import pygame
 from pygame.locals import *
 import random
@@ -11,7 +12,7 @@ vec = pygame.math.Vector2
 HEIGHT = 600
 WIDTH = 850
 GROUND_Y = HEIGHT - 60
-ACC = 0.8
+ACC = 1
 FRIC = -0.12
 SCORE_FONT = pygame.font.Font("Pixelta.ttf", 50)
 SCORE = 0
